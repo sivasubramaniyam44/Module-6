@@ -41,5 +41,7 @@ print(rect.get_width())
 ```
 ## Output
 <img width="481" height="242" alt="image" src="https://github.com/user-attachments/assets/f485d0d4-750a-46e5-8c0f-a6676664d7bb" />
+
+
 ## Result
 Thus the python program is executed successfully.
